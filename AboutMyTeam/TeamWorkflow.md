@@ -3,9 +3,9 @@
 ## Members
 | Name | Student ID | Branch | Responsible for |
 |---|---|---|---|
-| Nattacha Ackahat | 673380582-6 | Nattacha_5826 | Fizz |
+| Ratchanon Pradabkaew | 673380599-9 | Ratchanon_5999 | Fizz |
 | Patipan Pantale | 673380411-3 | Patipan_4113 | Buzz |
-| Ratchanon Pradabkaew | 673380599-9 | Ratchanon_5999 | FizzBuzz + แสดงผล 1–100 |
+| Nattacha Ackahat | 673380582-6 | Nattacha_5826 | FizzBuzz + แสดงผล 1–100 |
 
 ## Workflow
 1. Clone repo แล้วสร้าง branch ของตัวเอง (`ชื่อจริง_รหัส4ตัวท้าย`) ทำงานบน branch ตัวเองเท่านั้น
