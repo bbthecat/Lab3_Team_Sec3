@@ -3,7 +3,10 @@ import java.util.List;
 
 public class FizzBuzz {
     public static String convert(int n) {
-        if (n % 3 == 0) return "Fizz";
+        boolean fizz = FizzRule.isFizz(n), buzz = BuzzRule.isBuzz(n);
+        if (fizz && buzz) return "FizzBuzz";
+        if (fizz) return "Fizz";
+        if (buzz) return "Buzz";
         return String.valueOf(n);
     }
 

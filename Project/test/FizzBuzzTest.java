@@ -17,5 +17,19 @@ class FizzBuzzTest {
         assertEquals(100, list.size());
         assertEquals("1", list.get(0));
         assertEquals("Fizz", list.get(2));
+        assertEquals("Buzz", list.get(4));
+        assertEquals("FizzBuzz", list.get(14));
+        assertEquals("Buzz", list.get(99));
+    }
+
+    // FizzBuzz (Nattacha_5826)
+    @Test void multipleOf5ReturnsBuzz() {
+        assertEquals("Buzz", FizzBuzz.convert(5));
+        assertEquals("Buzz", FizzBuzz.convert(100));
+    }
+    @Test void multipleOf3And5ReturnsFizzBuzz() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(15));
+        assertEquals("FizzBuzz", FizzBuzz.convert(30));
+        assertEquals("FizzBuzz", FizzBuzz.convert(90));
     }
 }
